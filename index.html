@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ClientDesk</title>
+<style>
+:root{color-scheme:light dark}body{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:auto;padding:16px}
+input,select,button{font:inherit;padding:8px;margin:2px}li{list-style:none;border-bottom:1px solid #8886;padding:8px 0}
+ul{padding:0}#owed{font-size:2rem}
+</style>
+<h1>ClientDesk</h1><p id="msg" role="alert"></p>
+<form id="auth"><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password" minlength="8" required>
+<button value="login">Sign in</button><button value="register">Create account</button></form>
+<main hidden>
+<p id="owed"></p>
+<h2>Clients</h2><form id="client"><input name="name" placeholder="Client name" required><input name="email" type="email" placeholder="Email"><button>Add client</button></form><ul id="clients"></ul>
+<h2>Invoices</h2><form id="invoice"><select name="clientId" required></select><input name="title" placeholder="Work done" required><input name="amount" type="number" min="1" step="0.01" placeholder="Amount (₹)" required><input name="due" type="date" required><button>Add invoice</button></form><ul id="invoices"></ul>
+</main>
+<script src="app.js"></script>
